@@ -1,0 +1,135 @@
+/* CSS Style file */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #222222;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-size: 10px;
+}
+
+header {
+    background-color: #0750b5;
+    color: white;
+    text-align: center;
+    padding: 7px 0 4px;
+}
+
+header h1 {
+    margin: 0 0 5px;
+    font-size: 16px;
+}
+
+nav a {
+    display: inline-block;
+    padding: 3px 7px;
+    color: white;
+    text-decoration: none;
+}
+
+
+section {
+    padding: 3px 15px 20px;
+    text-align: center;
+}
+
+section h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+#about p {
+    margin: 8px auto 22px;
+}
+
+.profile-image {
+    width: 196px;
+    height: 196px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+/* Separators */
+hr {
+    margin: 0;
+    border: 0;
+    border-top: 1px solid #aaaaaa;
+}
+
+table {
+    width: 50%;
+    max-width: 520px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+th,
+td {
+    padding: 6px;
+    border: 1px solid #0750b5;
+    text-align: center;
+}
+
+th {
+    background-color: #0750b5;
+    color: white;
+}
+
+#skills{
+    background-color: #eeeeee;
+}
+
+
+.project-card {
+    width: 52%;
+    max-width: 560px;
+    margin: 10px auto;
+    padding: 16px;
+    background-color: white;
+    border: 1px solid #d2d2d2;
+    border-radius: 7px;
+}
+
+
+.contact-table {
+    text-align: left;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 5px;
+    font-size: 12px;
+}
+
+textarea {
+    min-height: 35px;
+    resize: vertical;
+}
+
+.send-cell {
+    text-align: center;
+}
+
+
+/* Footer */
+footer {
+    padding: 8px;
+    background-color: #0750b5;
+    color: white;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
